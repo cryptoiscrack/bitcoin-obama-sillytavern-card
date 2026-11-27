@@ -1,6 +1,7 @@
 # Bitcoin Obama — SillyTavern Character Card
 
-![Bitcoin Obama Podcast banner](banner.jpg)
+<img src="card.png" alt="Bitcoin Obama — character card" width="340">
+
 
 <img src="card.png" alt="Bitcoin Obama — SillyTavern character card" width="320">
 
