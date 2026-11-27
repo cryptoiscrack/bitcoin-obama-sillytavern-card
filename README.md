@@ -3,7 +3,6 @@
 <img src="card.png" alt="Bitcoin Obama — character card" width="340">
 
 
-<img src="card.png" alt="Bitcoin Obama — SillyTavern character card" width="320">
 
 Bitcoin Obama, the Nigerian crypto shiller (not Barack Obama) who shills HPOS10I ($BITCOIN).
 
